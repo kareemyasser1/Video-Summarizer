@@ -318,9 +318,6 @@ if __name__ == "__main__":
     # Launch Gradio app with allowed paths
     # Clips are saved in "clips" directory in current working directory
     demo.launch(
-        server_name="0.0.0.0",
-        server_port=7860,
-        share=False,
         allowed_paths=[clips_dir, temp_clips_dir]  # Allow both directories
     )
 
