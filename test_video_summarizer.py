@@ -95,7 +95,7 @@ def test_openrouter_api():
     try:
         from openai import OpenAI
         
-        api_key = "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"
+        api_key = ""
         
         client = OpenAI(
             base_url="https://openrouter.ai/api/v1",
@@ -121,7 +121,7 @@ def test_video_summarizer_class():
     try:
         from video_summarizer import VideoSummarizer
         
-        api_key = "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"
+        api_key = ""
         
         summarizer = VideoSummarizer(
             openrouter_api_key=api_key,
