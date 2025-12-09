@@ -16,7 +16,7 @@ load_dotenv()
 # Get OpenRouter API key from environment or use default
 OPENROUTER_API_KEY = os.getenv(
     "OPENROUTER_API_KEY", 
-    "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"
+    ""
 )
 
 # Initialize summarizer (lazy loading)
